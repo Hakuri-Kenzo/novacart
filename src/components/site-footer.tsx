@@ -20,7 +20,7 @@ export function SiteFooter() {
             names are invented, and the photographs are stock images from Unsplash.
           </p>
         </div>
-        <p aria-hidden className="mt-10 select-none overflow-hidden whitespace-nowrap text-[23.5vw] font-extrabold leading-[0.72] tracking-[-0.07em] text-white/15 lg:text-[21rem]">NovaCart</p>
+        <p aria-hidden className="mt-10 select-none overflow-hidden whitespace-nowrap text-[21vw] font-extrabold leading-[0.72] tracking-[-0.07em] text-white/15 xl:text-[17.5rem]">NovaCart</p>
       </div>
     </footer>
   );
