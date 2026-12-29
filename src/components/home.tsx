@@ -15,7 +15,7 @@ export function HeroTile({ id, className }: { id: string; className?: string }) 
     <Link href={`/product/${id}/`} className={cx("group relative block min-h-52 overflow-hidden rounded-panel bg-wash", className)}>
       <Photo src={p.image} alt={p.name} priority sizes="(min-width: 1024px) 55vw, 100vw" className="absolute inset-0 size-full transition-transform duration-700 group-hover:scale-[1.03]" />
       <span className="absolute bottom-3 left-3 rounded-control bg-white px-3 py-1.5 text-sm font-semibold md:text-base">{p.name}</span>
-      <PriceTag product={p} className="absolute right-0 top-4 md:text-xl" />
+      <PriceTag product={p} className={cx("absolute right-0 top-4 md:text-xl", id === "orbit-headphones" && "bg-white!")} />
     </Link>
   );
 }

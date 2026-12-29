@@ -99,3 +99,15 @@ test("staff can restock, add, hide and delete products", async ({ page }) => {
   await page.getByRole("button", { name: "Delete product" }).click();
   await expect(page.getByRole("button", { name: "Edit Test Stool" })).toBeHidden();
 });
+
+test("the homepage button stays inside its panel at every width", async ({ page }) => {
+  for (const [width, height] of [[1024, 700], [1360, 850], [1920, 1080]]) {
+    await page.setViewportSize({ width, height });
+    await page.goto("/");
+    const button = (await page.getByRole("link", { name: "Shop everything" }).boundingBox())!;
+    const next = (await page.getByRole("heading", { name: "Pick an aisle" }).boundingBox())!;
+    const panel = (await page.locator("h1").locator("..").boundingBox())!;
+    expect(button.y + button.height).toBeLessThanOrEqual(panel.y + panel.height);
+    expect(button.y + button.height).toBeLessThan(next.y);
+  }
+});
