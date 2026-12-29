@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "./base.css";
+
+@theme {
+  --color-paper: #ffffff;
+  --color-surface: #ffffff;
+  --color-ink: #191b2a;
+  --color-muted: #5a5e73;
+  --color-line: #dfe2ec;
+  --color-line-strong: #8c91a6;
+  --color-wash: #eff1f8;
+  --color-accent: #2a3bd6;
+  --color-accent-strong: #1c2aa8;
+  --color-on-accent: #ffffff;
+  --color-tag: #ffc61a;
+  --color-danger: #c02a36;
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --font-body: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --radius-control: 0.6rem;
+  --radius-panel: 1rem;
+}
+
+h1, h2, h3 { font-weight: 700; line-height: 1; letter-spacing: -0.03em; }
+
+/* Prices sit on a shelf ticket with a punched corner. */
+.price-tag {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  background: var(--color-tag);
+  color: var(--color-ink);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  padding: 0.35rem 0.75rem 0.35rem 1.35rem;
+  clip-path: polygon(0.7rem 0, 100% 0, 100% 100%, 0.7rem 100%, 0 50%);
+}
