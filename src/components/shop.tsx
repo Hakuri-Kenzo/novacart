@@ -54,7 +54,7 @@ export function Shop() {
         <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
           {toggle("In stock", query.inStock, "stock")}
           {toggle("Reduced", query.reduced, "reduced")}
-          <select aria-label="Sort" className={cx(inputClass, "w-auto")} value={query.sort} onChange={(e) => update({ sort: e.target.value === "newest" ? "" : e.target.value })}>
+          <select aria-label="Sort" className={cx(inputClass, "w-auto!")} value={query.sort} onChange={(e) => update({ sort: e.target.value === "newest" ? "" : e.target.value })}>
             {Object.entries(SORTS).map(([v, l]) => <option key={v} value={v}>{l}</option>)}
           </select>
         </div>

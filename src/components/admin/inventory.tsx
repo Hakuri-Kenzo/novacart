@@ -40,7 +40,7 @@ function StockRow({ product: p }: { product: Product }) {
         <div><p className="font-semibold">{p.name}</p><p className="text-sm text-muted">Warn at {p.lowStockAt}</p></div>
         <p className={cx("col-start-2 text-sm font-semibold sm:col-start-auto", level === "Healthy" ? "text-muted" : "text-danger")}>{level}</p>
         <div className="col-start-2 flex gap-2 sm:col-start-auto">
-          <input aria-label={`Stock of ${p.name}`} inputMode="numeric" aria-invalid={!valid || undefined} className={cx(inputClass, "w-24")} value={value} onChange={(e) => setValue(e.target.value)} />
+          <input aria-label={`Stock of ${p.name}`} inputMode="numeric" aria-invalid={!valid || undefined} className={cx(inputClass, "w-24!")} value={value} onChange={(e) => setValue(e.target.value)} />
           <Button type="submit" look="outline" disabled={!valid || Number(value) === p.stock}>Save</Button>
         </div>
       </form>
