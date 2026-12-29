@@ -2,7 +2,7 @@
 
 An online shop with a catalogue, bag, wishlist, demo checkout, order tracking and a store admin that manages stock.
 
-**Live demo:** LIVE_URL
+**Live demo:** https://novacart-liard.vercel.app
 
 This is a portfolio project. **Payment is simulated:** no card details are requested, nothing is charged and nothing is shipped. Product names are invented and photos are stock images from [Unsplash](https://unsplash.com/license).
 
